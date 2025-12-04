@@ -1,0 +1,564 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f01f35ec79c2cb14096995c4807eff25, type: 3}
+  m_Name: ZodiacGlobalData
+  m_EditorClassIdentifier: Assembly-CSharp::ZodiacGlobalData
+  zodiacDataPresets:
+  - ID: Simple
+    Lines:
+    - Today it is useful to listen to your intuition - it will help you make the
+      right choice.
+    - A small step today will lead to big results tomorrow.
+    - Meeting a new person may open unexpected opportunities.
+    - Today, pay attention to your health and rest - it will bring clarity.
+    - Minor difficulties will help you understand what is truly important.
+    - Try to be patient - it will help avoid unnecessary mistakes.
+    - Today is favorable for creativity and self-expression.
+    - A good mood today will attract positive events.
+    - Do not be afraid to ask for help - support will come at the right moment.
+    - Today it is useful to deal with small tasks - it will free space for important
+      ones.
+    - A new idea that comes today may become the start of a big project.
+    - Pay attention to details - they will help avoid misunderstandings.
+    - Today, be generous and attentive to others.
+    - The evening is suitable for reflection and planning for the future.
+    - Today it is useful to let go of the old to make room for the new.
+    - A spontaneous decision today may lead to an unexpectedly pleasant outcome.
+    - A good day for learning and discovering new knowledge.
+    - Today is favorable for strengthening relationships with loved ones.
+    - Mood affects events - keep a positive attitude.
+    - Today, do something pleasant for yourself - it will energize you.
+    - A small risk today may open new horizons.
+    - Be attentive to your words - they can influence important decisions.
+    - Today is a day for harmony and inner calm.
+    - Do not postpone important things - small steps lead to big results.
+    - Today it is useful to listen rather than speak - it will bring new ideas.
+    - An unexpected meeting may leave a positive impression.
+    - Today is favorable for showing care to loved ones.
+    - A good day for planning budget and financial steps.
+    - Spend some time in nature - it will restore your energy.
+    - Today it is useful to clear your mind of worries and focus on the present.
+    - Small successes today will lead to big victories tomorrow.
+    - Today it is useful to be flexible and adapt to changes.
+    - The day is suitable for creativity, even small steps count.
+    - Today it is useful to write down your thoughts - it will clarify your inner
+      state.
+    - Be open to new opportunities - they may come unexpectedly.
+    - Today it is useful to show kindness even to strangers.
+    - The evening is suitable for relaxation and meditation.
+    - Today is favorable for learning something new.
+    - Do not be afraid to experiment - new approaches will be beneficial.
+    - Today, pay attention to your habits and routine.
+    - A small change today will bring joy tomorrow.
+    - Today it is useful to listen to your intuition, especially in important matters.
+    - Try to avoid rushing - it will help prevent mistakes.
+    - Today is a day for harmony with others and inner balance.
+    - A good day for small joys and pleasant surprises.
+    - Today it is useful to forgive old grievances and let go of negativity.
+    - An unexpected gift or pleasant news may arrive.
+    - Today is favorable for strengthening friendships.
+    - Notice details - they can lead to important discoveries.
+    - Today it is useful to act calmly and without hurry.
+    - A small act of self-care today will bring long-term benefits.
+    - Today is a day for creativity and inspiration.
+    - Try to be open to new ideas and perspectives.
+    - Today it is useful to finish what you started - it will bring satisfaction.
+    - The day is favorable for planning and organization.
+    - Today it is important to listen to yourself and your desires.
+    - You may meet someone who helps solve a problem.
+    - Today it is useful to devote time to physical activity - it will energize you.
+    - A small change in habits will have a noticeable effect.
+    - Today is a day for harmony with yourself and others.
+    - Today it is useful to be patient - it will help avoid conflicts.
+    - Unexpected opportunities for professional growth may arise.
+    - Today is a day for thoughtful decisions and calm analysis.
+    - Try to notice positive moments - they will give strength.
+    - Today it is useful to devote time to your favorite activity or hobby.
+    - The day is suitable for strengthening relationships with loved ones.
+    - Today it is important to focus on your goals without stress.
+    - A pleasant surprise may lift your mood.
+    - Today is a day for reflection on the future and new plans.
+    - A small act of kindness today will bring joy to you and others.
+    - Today it is useful to pay attention to details at work and at home.
+    - The day is favorable for self-improvement and learning.
+    - Today it is useful to plan your day in advance - it will bring efficiency.
+    - A small initiative today will lead to positive changes.
+    - Today is a day for inner harmony and calm.
+    - Try to notice small joys - they make the day brighter.
+    - Today is suitable for strengthening emotional balance.
+    - Pleasant surprises in interactions with people are possible.
+    - Today it is useful to show patience and care for loved ones.
+    - The day is favorable for new beginnings and experiments.
+    - Today it is useful to let go of anxiety and focus on the present.
+    - Small successes today will lead to greater joys tomorrow.
+    - Today is a day for attentive treatment of your thoughts and feelings.
+    - Try to notice opportunities that appear unexpectedly.
+    - Today it is useful to do something pleasant for yourself.
+    - The day is suitable for harmony with others and caring for loved ones.
+    - Today it is important to maintain calm and inner confidence.
+    - New ideas may appear today that bring inspiration.
+    - Today is a day for small but important tasks.
+    - Today it is useful to show kindness and support to others.
+    - A small change today will bring a sense of freshness and renewal.
+    - The day is favorable for learning and expanding horizons.
+    - Today it is useful to be attentive to your emotions and desires.
+    - Today is suitable for planning and organizing the future.
+    - Try to notice positive moments - they make the day brighter.
+    - Today it is useful to pay attention to loved ones and close people.
+    - The day is favorable for harmony with yourself and others.
+    - Today it is important to maintain inner balance and calm.
+    - A small act of care for yourself and others today will bring long-term benefits.
+    - Today is a day for joy, inspiration, and pleasant discoveries.
+    Behviour: 0
+  - ID: Love
+    Lines:
+    - Today is favorable for warm conversations and honesty.
+    - Listen to your feelings - they will point you in the right direction.
+    - A small step toward another person will improve mutual understanding.
+    - Patience today will strengthen your connection.
+    - Openness will help avoid misunderstandings.
+    - Pleasant news from a loved one is possible.
+    - The day is suitable for restoring harmony in relationships.
+    - Show attention - it will be noticed and appreciated.
+    - A small compliment today will create a big mood boost.
+    - An honest conversation will ease tension.
+    - Today you can safely express your feelings.
+    - A small gesture of care will improve the atmosphere in your relationship.
+    - An unexpected sign of affection from someone is possible.
+    - A good day to remind someone of your love.
+    - Spend time with those who are dear to you.
+    - Avoid harsh words today.
+    - A warm message or call will strengthen the connection.
+    - The day is favorable for romantic plans.
+    - A small walk together will restore harmony.
+    - 
+    - A resurfaced memory may awaken tenderness.
+    - The day is suitable for bringing lightness back into communication.
+    - Support shown today will bring you closer.
+    - Listening is more important than arguing today.
+    - A warm sign of attention from an unexpected person is possible.
+    - Be open - sincerity builds trust.
+    - The day is favorable for reconciliation.
+    - Letting go of small grievances will make room for warmth.
+    - Today you can offer something new to the relationship.
+    - Simple words of gratitude will strengthen your bond.
+    - Try to give more time to your loved ones.
+    - The day is favorable for romantic surprises.
+    - Taking initiative today will be beneficial.
+    - A sincere gesture will help overcome long-standing tension.
+    - Feelings may show themselves more vividly today.
+    - Trust will be the key to success.
+    - Gently remind someone you like about yourself.
+    - Listen to your heart today.
+    - Small signs of attention will bring joy into your home.
+    - A good day for making future plans together.
+    - Unexpected support from a loved one is possible.
+    - 
+    - A small romantic gesture will improve the mood for both of you.
+    - The day is suitable for emotional closeness.
+    - Intuition will guide you through a difficult conversation.
+    - Avoid jealousy and suspicion today.
+    - A warm hug will solve more than words.
+    - The day is favorable for restoring peace.
+    - You can safely express tenderness today.
+    - Attention to details will help you understand your partner better.
+    - A calm, gentle discussion will help with an important issue.
+    - The day is suitable for small romantic adventures.
+    - Remember what once brought you together.
+    - Sincerity will open the path to better understanding.
+    - The day is favorable for building trust.
+    - A small compromise today will strengthen the relationship.
+    - Patience will pay off.
+    - A warm reconciliation is possible today.
+    - A good day to remind someone of your feelings.
+    - Tender words will be especially meaningful today.
+    - Be kinder to those around you.
+    - Pleasant confessions or hints are possible.
+    - The day is favorable for strengthening emotional bonds.
+    - Avoid jumping to conclusions - they may mislead you.
+    - Give your partner a bit of space today.
+    - 
+    - You may receive an unexpected sign of affection from someone you know.
+    - The day is suitable for a romantic gesture.
+    - Show care - it will strengthen your closeness.
+    - Talk about your dreams and desires today.
+    - The day is favorable for strengthening mutual respect.
+    - Feelings may appear more vividly than usual.
+    - Share warmth today.
+    - A small trip or walk will bring you closer.
+    - Avoid excessive criticism - it may hurt.
+    - Remember the importance of tenderness today.
+    - The day is suitable for discussing your shared future.
+    - A gentle conversation will ease tension.
+    - 
+    - Unexpected romantic inspiration is possible today.
+    - A small gift or sign of attention will strengthen your bond.
+    - Handle disputes gently today.
+    - The day is favorable for open conversations.
+    - Spend at least some time with your loved one.
+    - Be honest, but delicate.
+    - A new warm energy may appear in the relationship.
+    - Do not keep everything inside - softness helps.
+    - The day is suitable for rebuilding trust.
+    - A warm gesture from someone unexpected is possible.
+    - It is useful to set priorities in the relationship today.
+    - Take a step forward - the response will be positive.
+    - The day is favorable for simple, sincere romance.
+    - Feelings may gain new depth today.
+    - Wise advice from a loved one may help in a romantic situation.
+    - Appreciate moments of closeness today.
+    - The day is suitable for smoothing sharp edges.
+    - Mutual support will be the key to harmony.
+    - Be more emotionally open today.
+    - Tenderness will be especially meaningful today.
+    - The day is suitable for starting a new chapter in your relationship.
+    Behviour: 0
+  - ID: Money
+    Lines:
+    - Today is favorable for finishing long-postponed work tasks.
+    - A good day for budgeting and analyzing expenses.
+    - A small initiative at work will bring a noticeable result.
+    - Unexpected advice may improve your professional plans.
+    - Avoid rushing in financial matters today.
+    - Favorable time for calmly analyzing work processes.
+    - A new chance to show yourself at work is possible.
+    - Listen to an idea that seems minor - it may bring profit.
+    - Focus on stability rather than risk today.
+    - A small improvement in habits will make your workday more productive.
+    - The day is suitable for careful financial steps.
+    - Unexpected recognition of your achievements is possible.
+    - Someone may offer a small but useful side job.
+    - Pay close attention to documents today.
+    - A favorable day for calculations and agreements.
+    - A small contribution today will bring future growth.
+    - A new source of income may appear unexpectedly.
+    - Avoid major expenses today.
+    - An opportunity to show initiative at work will arise.
+    - A good moment for learning new professional skills.
+    - Restore order in work notes and tasks today.
+    - Reevaluate priorities - this will boost efficiency.
+    - A good day to improve financial discipline.
+    - Someone may offer beneficial cooperation.
+    - It is important to stay calm at the workplace.
+    - A small idea may grow into a profitable project.
+    - The day is favorable for thoughtful decisions.
+    - Unexpected expenses are possible - stay alert.
+    - Business negotiations go well today.
+    - Set aside time for strategic thinking.
+    - Your efforts will be noticed by management today.
+    - Focus on quality rather than speed.
+    - The day is suitable for long-term planning.
+    - A small bonus or reward may appear.
+    - Avoid overloading yourself with extra tasks today.
+    - A good day to clarify project details.
+    - A small financial opportunity will appear unexpectedly.
+    - The day is favorable for starting a new work cycle.
+    - Pay attention to intuition in financial matters.
+    - Set aside part of your income today.
+    - A good day to improve financial habits.
+    - A work-related call or message may arrive.
+    - Spend time on professional development.
+    - Your opinion is particularly valuable to colleagues today.
+    - The day is favorable for searching new income opportunities.
+    - Double-check important data and calculations today.
+    - Progress in a long-term project is possible.
+    - Avoid impulsive purchases today.
+    - A good day for communicating with coworkers.
+    - Useful professional recommendations are possible.
+    - The day is suitable for finding ways to increase efficiency.
+    - Act confidently and calmly today.
+    - New ideas for increasing income are possible.
+    - A good moment to discuss work conditions.
+    - Show responsibility in important matters today.
+    - A small but pleasant financial surprise is possible.
+    - A good day for exploring new work tools.
+    - Avoid unnecessary expenses today.
+    - Organize your workspace.
+    - Unexpected support from a colleague is possible.
+    - The day is favorable for professional communication.
+    - A small saving today will pay off later.
+    - Focus on high-priority tasks today.
+    - Work progress today may lift your mood.
+    - A good day for analyzing your career goals.
+    - Reconsider your financial approach.
+    - Useful professional connections may appear.
+    - A good day for discussing new projects.
+    - Distribute workload wisely and avoid burnout today.
+    - An idea may appear that improves your workflow.
+    - The day is suitable for strengthening your professional authority.
+    - Avoid conflicts at the workplace today.
+    - A small but important financial find is possible.
+    - The day is favorable for increasing productivity.
+    - Pay attention to accuracy in work tasks today.
+    - A meeting important for your career is possible.
+    - Maintain a balance between work and rest today.
+    - A small initiative will make you stand out.
+    - Unexpected profit is possible.
+    - A good day for long-term (non-risky) investments.
+    - Show diligence in your work today.
+    - A small career step will bring you closer to a big goal.
+    - The day is suitable for a calculated financial approach.
+    - Pay attention to paperwork today.
+    - Useful feedback from colleagues or supervisors is possible.
+    - The day is favorable for new plans and ideas.
+    - Avoid unconsidered decisions today.
+    - A small additional income is possible.
+    - A good day for learning financial literacy.
+    - Analyze your professional strengths.
+    - Take a step toward developing a personal project today.
+    - A new earning opportunity may appear.
+    - The day is favorable for cooperation.
+    - Focus on key work tasks today.
+    - Positive news related to work is possible.
+    - Be careful with financial calculations today.
+    - A good day for skill improvement.
+    - Improvement in financial stability is possible.
+    - Approach business matters calmly today.
+    - The day will bring small but meaningful progress.
+    Behviour: 0
+  - ID: Art
+    Lines:
+    - Today is a favorable day for learning new material.
+    - A good time for creativity - ideas will come easily.
+    - Small progress in learning will bring a sense of satisfaction.
+    - Today it is useful to try a new approach to a familiar task.
+    - A burst of inspiration may lead to an interesting idea.
+    - Spend time practicing - it will strengthen your skills.
+    - The day is suitable for reading and gaining new knowledge.
+    - Today it is useful to outline your learning goals.
+    - A small step in creativity will lead to vivid results.
+    - You may meet someone who inspires new ideas.
+    - Today it is important to be curious.
+    - A good day for studying complex topics - thinking is clearer than usual.
+    - Creative energy will be especially strong today.
+    - Inspiration may come from an unexpected source.
+    - Today it is useful to review your study methods.
+    - The day is suitable for experiments in creativity.
+    - A small discovery will change your perspective on a topic.
+    - Today it is worth listening to intuition - it will guide the right way.
+    - Progress is possible in material studied for a long time.
+    - Today it is useful to review old knowledge.
+    - A creative idea may come suddenly.
+    - The day is favorable for solving educational questions.
+    - Today it is important to focus on concentration.
+    - A new topic may arise that will captivate you for a long time.
+    - Today it is useful to try a new tool or technique.
+    - A complex task will become clearer.
+    - The day is suitable for inspiring discussions.
+    - Today it is important to trust the learning process.
+    - A creative breakthrough is possible.
+    - Knowledge gained today will be useful in the future.
+    - It is worth dedicating time to self-education.
+    - Today it is useful to structure your thoughts.
+    - The day is suitable for learning something completely new.
+    - An opportunity to learn a new skill may appear unexpectedly.
+    - Today it is important to pay attention.
+    - A simple creative experiment will give an interesting result.
+    - The day is favorable for research activities.
+    - Today it is useful to work slowly and thoughtfully.
+    - A new idea may elevate a project to a higher level.
+    - The day is suitable for reading inspiring materials.
+    - Today it is important to show attention to details.
+    - Progress is possible in a creative project.
+    - Today it is useful to learn through practice.
+    - The day is favorable for group learning.
+    - A valuable thought may arise during conversation.
+    - Today it is worth dedicating time to learning a new approach.
+    - Creative energy will help solve a complex task.
+    - The day is suitable for planning a creative project.
+    - A small discovery will expand your horizons.
+    - Today it is useful to spend time on inspiring music or art.
+    - The day is favorable for self-expression through creativity.
+    - Unexpected progress in learning is possible today.
+    - Today it is important to avoid perfectionism - play with form.
+    - A good day for reviewing important topics.
+    - Today it is useful to share creative findings.
+    - A new inspiring project may appear.
+    - The day is suitable for searching new sources of knowledge.
+    - Today it is worth paying attention to accuracy in work.
+    - An interesting turn in learning is possible.
+    - Today it is useful to ask a question that has long concerned you.
+    - The day is favorable for studying technical skills.
+    - An unexpected creative rise is possible today.
+    - Today it is worth taking a small practical step.
+    - Learning information will be absorbed more easily than usual.
+    - The day is suitable for brainstorming.
+    - An unexpected interest in a new topic may arise.
+    - Today it is useful to organize study materials.
+    - A creative experiment will bring an interesting result.
+    - The day is favorable for expanding horizons.
+    - Today it is useful to learn at a comfortable pace.
+    - An unexpected flow of inspiration may appear.
+    - Dedicate time to a creative warm-up today.
+    - The day is suitable for studying previously unclear topics.
+    - Today it is important to have confidence in your abilities.
+    - A new engaging idea may appear.
+    - The day is favorable for writing, drawing, music, and any creative expression.
+    - Today it is worth taking a risk and trying a new style.
+    - A study task will seem easier after a short break.
+    - Today it is useful to systematize your knowledge.
+    - An unexpected insight may occur.
+    - The day is suitable for in-depth study of a complex topic.
+    - An interesting creative opportunity may appear.
+    - Today it is useful to develop patience.
+    - You will feel the desire to learn something new.
+    - The day is favorable for creativity connected to emotions.
+    - Today it is worth carefully listening to inspiring ideas from others.
+    - Clarity may arise on a question that has long troubled you.
+    - Today it is important not to fear mistakes - they are part of the process.
+    - You may discover a new talent or interest.
+    - The day is suitable for working on a personal project.
+    - Today it is useful to take a small creative break for inspiration.
+    - Progress is possible in a long-started learning task.
+    - Today it is worth dedicating time to developing imagination.
+    - The day is favorable for deepening knowledge.
+    - Today it is useful to work on attentiveness.
+    - Unexpected help in learning may appear.
+    - Today it is worth trying to combine different ideas.
+    - The day is suitable for calm, thoughtful work.
+    - A creative rise is possible later in the evening.
+    - Today it is useful to trust the process - inspiration will come.
+    Behviour: 0
+  - ID: Compatibility
+    Lines:
+    - You understand each other well thanks to shared values.
+    - Your personalities complement each other, enhancing each other's strengths.
+    - Different approaches to life create balance in the relationship.
+    - Your emotional compatibility allows you to handle conflicts easily.
+    - You motivate each other to personal growth.
+    - Shared interests help you find common topics for conversation.
+    - Different temperaments sometimes cause friction but teach compromise.
+    - Your compatibility is built on respect for personal boundaries.
+    - You feel each other without words due to similar emotional sensitivity.
+    - Your life goals align, making the union stable.
+    - Different habits sometimes cause irritation but, with the right approach, strengthen
+      the relationship.
+    - You easily support each other in difficult situations.
+    - Your compatibility is shown in your ability to forgive and make concessions.
+    - You feel harmony in communication thanks to similar life priorities.
+    - Your differences stimulate growth and development for both partners.
+    - You can work together on common tasks, making the union productive.
+    - Shared values strengthen trust between you.
+    - You find pleasure in shared interests, enhancing closeness.
+    - Different views sometimes cause discussions, but they help understand each
+      other better.
+    - Your compatibility shows in your ability to listen and hear each other.
+    - You complement each other emotionally, creating stability.
+    - Similar character makes decision-making easier.
+    - Different approaches to work and rest create balance in shared life.
+    - Your union is strong due to mutual support and understanding.
+    - You can easily find compromises even when opinions differ.
+    - Differences in temperament make the relationship dynamic and interesting.
+    - Alignment of moral principles strengthens trust and closeness.
+    - You understand each other's motives without explanation.
+    - Different habits help broaden horizons and change familiar routines.
+    - Your compatibility is expressed through sharing joys and concerns.
+    - 
+    - Similar life goals make the union harmonious and stable.
+    - Differences in character teach patience and respect.
+    - Your compatibility manifests through mutual inspiration and support.
+    - You easily find common ground in complex matters thanks to similar logic.
+    - Differences in views stimulate dialogue and deepen understanding.
+    - Matching emotional perception makes the relationship comfortable.
+    - You complement each other with personal qualities and skills.
+    - Different levels of initiative sometimes create challenges but teach flexibility.
+    - Your compatibility is shown in respect for personal space.
+    - You harmoniously combine rationality and emotionality in communication.
+    - Shared interests strengthen joint activities and hobbies.
+    - Different reactions to stress help find balance in difficult moments.
+    - Your compatibility is expressed through sharing thoughts and feelings.
+    - You learn from each other, making the relationship developmental.
+    - Differences in character make the union richer and more diverse.
+    - Matching life priorities provide stability and trust.
+    - You feel comfort and security with each other.
+    - Different decision-making approaches sometimes create difficulties but teach
+      joint planning.
+    - 
+    - You sense each other's emotional rhythm, easing interaction.
+    - Different interests broaden perspectives and make communication diverse.
+    - 
+    - You maintain a balance between personal needs and the relationship.
+    - Differences in temperament help each develop patience and flexibility.
+    - Matching values simplify joint decision-making.
+    - You complement each other with skills and personal qualities.
+    - Different ways of expressing emotions may cause misunderstandings if not considered.
+    - Your compatibility is expressed through the ability to trust and be open.
+    - You feel comfortable in shared life thanks to common habits.
+    - Differences in communication styles make the relationship dynamic and interesting.
+    - Matching goals and plans contribute to union stability.
+    - You consider each other's weaknesses while supporting their development.
+    - Different views sometimes cause disputes but deepen understanding.
+    - Your compatibility is expressed through joint problem-solving.
+    - You complement each other emotionally, creating a harmonious atmosphere.
+    - Similar moral principles strengthen trust and respect.
+    - Differences in character stimulate growth and personal development.
+    - Your compatibility is expressed through the ability to compromise.
+    - You feel support and protection from your partner.
+    - Different planning approaches help find optimal solutions.
+    - Matching temperaments simplify joint decision-making.
+    - 
+    - Differences in emotional reactions enrich shared experiences.
+    - Your compatibility is expressed through harmonious role distribution.
+    - You feel confident with each other.
+    - Different interests create opportunities for new shared discoveries.
+    - Matching personal priorities strengthen trust and mutual respect.
+    - You maintain a balance between personal freedom and the relationship.
+    - Differences in behavior can be a source of growth and learning.
+    - Your compatibility is expressed through the ability to inspire each other.
+    - 
+    - Different decision-making styles sometimes create challenges but teach cooperation.
+    - Matching interests make shared time enjoyable and productive.
+    - You know how to listen and hear each other, strengthening the connection.
+    - Differences in views sometimes create disputes but deepen understanding.
+    - Your compatibility is expressed through mutual respect for personal boundaries.
+    - You feel harmony thanks to similar life perception.
+    - Different stress responses help create balance in the relationship.
+    - Matching values help avoid unnecessary conflicts.
+    - You complement each other emotionally and intellectually.
+    - Differences in character make the relationship richer and more interesting.
+    - Your compatibility is expressed through the ability to grow together.
+    - You know how to support each other in difficult times.
+    - Different approaches to life make the union multifaceted.
+    - Matching goals and interests strengthen the sense of partnership.
+    - 
+    - Differences in habits can be a source of new experiences and growth.
+    - Your compatibility is expressed through the ability to harmoniously combine
+      personal and shared life.
+    - You complement each other, creating a strong and balanced union.
+    Behviour: 2
+  SignData:
+  - zodiacSign: 0
+    spriteSign: {fileID: 21300056, guid: 7ab74e659e1f0a34d9cfec21c478fc12, type: 3}
+  - zodiacSign: 1
+    spriteSign: {fileID: 1886513218, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 2
+    spriteSign: {fileID: -1500549362, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 3
+    spriteSign: {fileID: -991832413, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 4
+    spriteSign: {fileID: 1955801376, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 5
+    spriteSign: {fileID: 887747262, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 6
+    spriteSign: {fileID: 1552606750, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 7
+    spriteSign: {fileID: -907273834, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 8
+    spriteSign: {fileID: -783140607, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 9
+    spriteSign: {fileID: -570290520, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 10
+    spriteSign: {fileID: -369405197, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 11
+    spriteSign: {fileID: 1389909171, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}
+  - zodiacSign: 12
+    spriteSign: {fileID: -1578890394, guid: 90b5033212b212e4fbca74a95d2b4878, type: 3}

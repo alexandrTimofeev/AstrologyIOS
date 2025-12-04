@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c330b51553669df49b5b2eb5616a362d, type: 3}
+  m_Name: SFXGlobalData
+  m_EditorClassIdentifier: Assembly-CSharp::SFXGlobalData
+  StandardClickOpen:
+    ID: 
+    clip: {fileID: 8300000, guid: 3e8309c4fa8f04d34a29bfad612312b9, type: 3}
+    volume: 0.25
+    pitch: 1
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 0
+    reverbPreset: 0
+  StandardClickClose:
+    ID: 
+    clip: {fileID: 8300000, guid: 16c25250151e04a37b489a3f056c8314, type: 3}
+    volume: 0.08
+    pitch: 0.1
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 0
+    reverbPreset: 0
+  StandardClickNonInteract:
+    ID: 
+    clip: {fileID: 8300000, guid: 16458abe8d5a64f7a8082f0de46d643f, type: 3}
+    volume: 0.5
+    pitch: 0.5
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 0
+    reverbPreset: 0
+  sfxPresets:
+  - ID: CreateButton
+    clip: {fileID: 8300000, guid: dfa2d32b9517348fd9a428c34ee7a111, type: 3}
+    volume: 0.15
+    pitch: 0.8
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 0
+    reverbPreset: 0
+  - ID: RemoveButton
+    clip: {fileID: 8300000, guid: 843ac6059dac4408ebf370871dac807a, type: 3}
+    volume: 0.15
+    pitch: 0.8
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 0
+    reverbPreset: 0
+  - ID: BlinkStars
+    clip: {fileID: 8300000, guid: 24eaeae153b524bb6a55fdcc7ee3c735, type: 3}
+    volume: 0.2
+    pitch: 2
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 1
+    reverbPreset: 6
+  - ID: OpenPrediction
+    clip: {fileID: 8300000, guid: 24eaeae153b524bb6a55fdcc7ee3c735, type: 3}
+    volume: 0.4
+    pitch: 0.5
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 1
+    reverbPreset: 6
+  - ID: ClosePrediction
+    clip: {fileID: 8300000, guid: 053063ea5bf1c4c58955206bb8fd7b0c, type: 3}
+    volume: 0.6
+    pitch: 0.3
+    pitchOffserRnd: 0
+    volumeOffserRnd: 0
+    IsUseReverb: 1
+    reverbPreset: 6
+  - ID: Type
+    clip: {fileID: 8300000, guid: 735f826fca45b42688cfbea0166e5c55, type: 3}
+    volume: 0.15
+    pitch: 0.5
+    pitchOffserRnd: 0.2
+    volumeOffserRnd: 0.03
+    IsUseReverb: 0
+    reverbPreset: 27
